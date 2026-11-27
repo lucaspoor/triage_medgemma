@@ -1,0 +1,646 @@
+==================== COPIAR DESDE AQUÍ (Dominio Cardiopulmonar (30 pacientes)) ====================
+You are performing retrospective ED triage using the 5-level KTAS scale:
+1 = Resuscitation (immediate life/limb threat, unresponsive)
+2 = Emergent (high risk, severe distress/vital instability, altered mental)
+3 = Urgent (moderate distress, stable vitals, prompt evaluation)
+4 = Less Urgent (mild symptoms, stable)
+5 = Non-Urgent (minor/chronic complaint, completely stable)
+
+Missing values mean unknown, not normal. Interpret pain in clinical context.
+
+Reference Examples (Different Clinical Area):
+Patient: 59y Male | Arrival: Private Ambulance | Type: Injury/Trauma
+Chief Complaint: both wrist pain
+Mental: Alert | Pain: 5/10
+Vitals: Temp 36.6C | HR 64 | RR 18 | SpO2 100% | BP 100/60
+KTAS: 2
+---
+Patient: 51y Female | Arrival: Private Car | Type: Illness (Non-trauma)
+Chief Complaint: Rt.arm weakness
+Mental: Responds to Verbal | Pain: Unknown
+Vitals: Temp 36.8C | HR 90 | RR 18 | SpO2 Unknown% | BP 179/112
+KTAS: 3
+---
+Patient: 27y Female | Arrival: Public Ambulance | Type: Injury/Trauma
+Chief Complaint: LBP - Low back pain
+Mental: Alert | Pain: 3/10
+Vitals: Temp 36.0C | HR 95 | RR 20 | SpO2 Unknown% | BP 149/90
+KTAS: 4
+
+Patients to classify:
+[ID 01]
+Patient: 79y Female | Arrival: Public Ambulance | Type: Illness (Non-trauma)
+Chief Complaint: abdomen discomfort
+Mental: Alert | Pain: 2/10
+Vitals: Temp 36.9C | HR 118 | RR 18 | SpO2 Unknown% | BP 151/77
+---
+[ID 04]
+Patient: 82y Male | Arrival: Private Ambulance | Type: Illness (Non-trauma)
+Chief Complaint: dyspnea
+Mental: Alert | Pain: Unknown
+Vitals: Temp 37.0C | HR 116 | RR 26 | SpO2 68% | BP 150/100
+---
+[ID 05]
+Patient: 79y Male | Arrival: Walking | Type: Illness (Non-trauma)
+Chief Complaint: pain, chest
+Mental: Alert | Pain: 6/10
+Vitals: Temp 36.3C | HR 110 | RR 20 | SpO2 Unknown% | BP 113/56
+---
+[ID 08]
+Patient: 69y Male | Arrival: Private Car | Type: Illness (Non-trauma)
+Chief Complaint: dyspnea
+Mental: Alert | Pain: Unknown
+Vitals: Temp 36.7C | HR 88 | RR 20 | SpO2 99% | BP 100/70
+---
+[ID 14]
+Patient: 44y Female | Arrival: Private Car | Type: Illness (Non-trauma)
+Chief Complaint: chest pain rt
+Mental: Alert | Pain: 4/10
+Vitals: Temp 36.0C | HR 70 | RR 20 | SpO2 Unknown% | BP 116/72
+---
+[ID 15]
+Patient: 80y Male | Arrival: Private Car | Type: Illness (Non-trauma)
+Chief Complaint: dyspnea
+Mental: Alert | Pain: 3/10
+Vitals: Temp 36.0C | HR 118 | RR 20 | SpO2 76% | BP 120/80
+---
+[ID 16]
+Patient: 37y Female | Arrival: Private Car | Type: Illness (Non-trauma)
+Chief Complaint: syncope
+Mental: Alert | Pain: Unknown
+Vitals: Temp 36.5C | HR 66 | RR 20 | SpO2 Unknown% | BP 164/79
+---
+[ID 17]
+Patient: 56y Male | Arrival: Private Car | Type: Illness (Non-trauma)
+Chief Complaint: Left chest pain
+Mental: Alert | Pain: 3/10
+Vitals: Temp 36.4C | HR 68 | RR 20 | SpO2 99% | BP 150/90
+---
+[ID 25]
+Patient: 24y Male | Arrival: Private Car | Type: Illness (Non-trauma)
+Chief Complaint: pain, chest
+Mental: Alert | Pain: 4/10
+Vitals: Temp 36.4C | HR 88 | RR 20 | SpO2 Unknown% | BP 112/76
+---
+[ID 30]
+Patient: 62y Female | Arrival: Private Car | Type: Illness (Non-trauma)
+Chief Complaint: ant. chest pain
+Mental: Alert | Pain: 3/10
+Vitals: Temp 37.4C | HR 100 | RR 20 | SpO2 98% | BP 150/90
+---
+[ID 32]
+Patient: 57y Female | Arrival: Public Ambulance | Type: Illness (Non-trauma)
+Chief Complaint: ant. chest pain
+Mental: Alert | Pain: 3/10
+Vitals: Temp 36.3C | HR 70 | RR 20 | SpO2 99% | BP 140/90
+---
+[ID 35]
+Patient: 24y Male | Arrival: Private Car | Type: Illness (Non-trauma)
+Chief Complaint: ant. chest pain
+Mental: Alert | Pain: 3/10
+Vitals: Temp 36.3C | HR 102 | RR 20 | SpO2 96% | BP 140/90
+---
+[ID 38]
+Patient: 74y Male | Arrival: Private Ambulance | Type: Illness (Non-trauma)
+Chief Complaint: ant. chest pain
+Mental: Alert | Pain: 6/10
+Vitals: Temp 36.6C | HR 60 | RR 20 | SpO2 96% | BP 110/60
+---
+[ID 40]
+Patient: 84y Male | Arrival: Public Ambulance | Type: Illness (Non-trauma)
+Chief Complaint: dyspnea
+Mental: Alert | Pain: Unknown
+Vitals: Temp 36.0C | HR 72 | RR 20 | SpO2 99% | BP 180/80
+---
+[ID 41]
+Patient: 49y Female | Arrival: Private Car | Type: Illness (Non-trauma)
+Chief Complaint: ant. chest pain
+Mental: Alert | Pain: Unknown
+Vitals: Temp 36.0C | HR 76 | RR 20 | SpO2 99% | BP 110/60
+---
+[ID 43]
+Patient: 33y Male | Arrival: Private Car | Type: Illness (Non-trauma)
+Chief Complaint: eye discomfort
+Mental: Alert | Pain: Unknown
+Vitals: Temp 37.2C | HR 81 | RR 20 | SpO2 Unknown% | BP 147/87
+---
+[ID 45]
+Patient: 25y Male | Arrival: Private Car | Type: Illness (Non-trauma)
+Chief Complaint: pain, chest
+Mental: Alert | Pain: 3/10
+Vitals: Temp 37.1C | HR 114 | RR 20 | SpO2 Unknown% | BP 160/94
+---
+[ID 46]
+Patient: 27y Female | Arrival: Private Car | Type: Illness (Non-trauma)
+Chief Complaint: cough
+Mental: Alert | Pain: Unknown
+Vitals: Temp 36.0C | HR 86 | RR 20 | SpO2 Unknown% | BP 118/85
+---
+[ID 47]
+Patient: 90y Female | Arrival: Public Ambulance | Type: Illness (Non-trauma)
+Chief Complaint: acute dyspnea
+Mental: Alert | Pain: Unknown
+Vitals: Temp 36.0C | HR 100 | RR 30 | SpO2 Unknown% | BP 65/45
+---
+[ID 48]
+Patient: 50y Male | Arrival: Private Car | Type: Illness (Non-trauma)
+Chief Complaint: chest palpitation
+Mental: Alert | Pain: Unknown
+Vitals: Temp 36.2C | HR 110 | RR 20 | SpO2 96% | BP 100/60
+---
+[ID 50]
+Patient: 74y Male | Arrival: Private Ambulance | Type: Injury/Trauma
+Chief Complaint: chest wall pain right
+Mental: Alert | Pain: 8/10
+Vitals: Temp 36.1C | HR 98 | RR 22 | SpO2 98% | BP 80/50
+---
+[ID 52]
+Patient: 89y Female | Arrival: Public Ambulance | Type: Illness (Non-trauma)
+Chief Complaint: Left chest pain
+Mental: Alert | Pain: 4/10
+Vitals: Temp 36.0C | HR 48 | RR 20 | SpO2 95% | BP 100/60
+---
+[ID 63]
+Patient: 65y Male | Arrival: Private Car | Type: Illness (Non-trauma)
+Chief Complaint: dyspnea
+Mental: Alert | Pain: Unknown
+Vitals: Temp 36.7C | HR 102 | RR 24 | SpO2 Unknown% | BP 206/96
+---
+[ID 76]
+Patient: 49y Male | Arrival: Private Ambulance | Type: Illness (Non-trauma)
+Chief Complaint: ant. chest pain
+Mental: Alert | Pain: 3/10
+Vitals: Temp 36.6C | HR 84 | RR 20 | SpO2 98% | BP 110/80
+---
+[ID 77]
+Patient: 80y Female | Arrival: Private Ambulance | Type: Illness (Non-trauma)
+Chief Complaint: dyspnea
+Mental: Responds to Pain | Pain: Unknown
+Vitals: Temp 36.6C | HR 100 | RR Unknown | SpO2 Unknown% | BP 100/60
+---
+[ID 79]
+Patient: 29y Male | Arrival: Private Car | Type: Illness (Non-trauma)
+Chief Complaint: pain, chest
+Mental: Alert | Pain: 3/10
+Vitals: Temp 36.5C | HR 82 | RR 20 | SpO2 Unknown% | BP 134/81
+---
+[ID 80]
+Patient: 70y Female | Arrival: Public Ambulance | Type: Illness (Non-trauma)
+Chief Complaint: dyspnea
+Mental: Responds to Verbal | Pain: 3/10
+Vitals: Temp 36.3C | HR 96 | RR 22 | SpO2 78% | BP Unknown
+---
+[ID 81]
+Patient: 23y Male | Arrival: Private Car | Type: Illness (Non-trauma)
+Chief Complaint: chest wall pain left
+Mental: Alert | Pain: 2/10
+Vitals: Temp 37.2C | HR 79 | RR 20 | SpO2 Unknown% | BP 143/78
+---
+[ID 85]
+Patient: 77y Female | Arrival: Walking | Type: Illness (Non-trauma)
+Chief Complaint: lower chest wall pain
+Mental: Alert | Pain: 5/10
+Vitals: Temp 36.6C | HR 88 | RR 16 | SpO2 Unknown% | BP 202/91
+---
+[ID 88]
+Patient: 24y Female | Arrival: Private Car | Type: Illness (Non-trauma)
+Chief Complaint: Near syncope
+Mental: Alert | Pain: Unknown
+Vitals: Temp 36.0C | HR 70 | RR 18 | SpO2 Unknown% | BP 139/77
+
+Classify every patient listed above. Respond ONLY with one line per patient in the exact format:
+ID XX: Y
+where XX is the 2-digit patient ID and Y is a single digit from 1 to 5. Do not include explanations or extra text.
+==================== HASTA AQUÍ ====================
+
+
+==================== COPIAR DESDE AQUÍ (Dominio Abdominal_GI (30 pacientes)) ====================
+You are performing retrospective ED triage using the 5-level KTAS scale:
+1 = Resuscitation (immediate life/limb threat, unresponsive)
+2 = Emergent (high risk, severe distress/vital instability, altered mental)
+3 = Urgent (moderate distress, stable vitals, prompt evaluation)
+4 = Less Urgent (mild symptoms, stable)
+5 = Non-Urgent (minor/chronic complaint, completely stable)
+
+Missing values mean unknown, not normal. Interpret pain in clinical context.
+
+Reference Examples (Different Clinical Area):
+Patient: 22y Male | Arrival: Private Car | Type: Illness (Non-trauma)
+Chief Complaint: Rt. Chest pain
+Mental: Alert | Pain: 2/10
+Vitals: Temp 36.6C | HR 84 | RR 20 | SpO2 98% | BP 110/80
+KTAS: 2
+---
+Patient: 37y Male | Arrival: Walking | Type: Illness (Non-trauma)
+Chief Complaint: pain, chest wall, Rt
+Mental: Alert | Pain: 5/10
+Vitals: Temp 37.2C | HR 70 | RR 18 | SpO2 Unknown% | BP 129/65
+KTAS: 3
+---
+Patient: 45y Female | Arrival: Private Car | Type: Illness (Non-trauma)
+Chief Complaint: Discomfort, Chest
+Mental: Alert | Pain: 3/10
+Vitals: Temp 36.7C | HR 70 | RR 20 | SpO2 Unknown% | BP 131/73
+KTAS: 4
+
+Patients to classify:
+[ID 00]
+Patient: 30y Female | Arrival: Private Car | Type: Illness (Non-trauma)
+Chief Complaint: RLQ pain
+Mental: Alert | Pain: 6/10
+Vitals: Temp 36.0C | HR 87 | RR 20 | SpO2 Unknown% | BP 113/67
+---
+[ID 02]
+Patient: 49y Male | Arrival: Private Car | Type: Illness (Non-trauma)
+Chief Complaint: abdomen distension
+Mental: Alert | Pain: Unknown
+Vitals: Temp 36.4C | HR 102 | RR 20 | SpO2 97% | BP 100/60
+---
+[ID 06]
+Patient: 57y Female | Arrival: Private Car | Type: Illness (Non-trauma)
+Chief Complaint: epigastric pain
+Mental: Alert | Pain: 5/10
+Vitals: Temp 36.4C | HR 68 | RR 20 | SpO2 Unknown% | BP 140/87
+---
+[ID 09]
+Patient: 44y Female | Arrival: Public Ambulance | Type: Illness (Non-trauma)
+Chief Complaint: LLQ pain
+Mental: Alert | Pain: 3/10
+Vitals: Temp 36.4C | HR 76 | RR 18 | SpO2 95% | BP 100/60
+---
+[ID 11]
+Patient: 65y Female | Arrival: Private Ambulance | Type: Illness (Non-trauma)
+Chief Complaint: hematemesis
+Mental: Alert | Pain: Unknown
+Vitals: Temp 36.9C | HR 90 | RR 22 | SpO2 97% | BP 130/80
+---
+[ID 12]
+Patient: 59y Male | Arrival: Private Car | Type: Illness (Non-trauma)
+Chief Complaint: distension, abd
+Mental: Alert | Pain: Unknown
+Vitals: Temp 36.8C | HR 100 | RR 16 | SpO2 Unknown% | BP 91/61
+---
+[ID 18]
+Patient: 28y Female | Arrival: Private Car | Type: Illness (Non-trauma)
+Chief Complaint: abd pain
+Mental: Alert | Pain: 3/10
+Vitals: Temp 37.3C | HR 90 | RR 20 | SpO2 Unknown% | BP 120/72
+---
+[ID 23]
+Patient: 57y Male | Arrival: Private Ambulance | Type: Illness (Non-trauma)
+Chief Complaint: Generalized abdominal pain
+Mental: Alert | Pain: Unknown
+Vitals: Temp 36.0C | HR 128 | RR 22 | SpO2 99% | BP 90/60
+---
+[ID 24]
+Patient: 66y Male | Arrival: Private Car | Type: Illness (Non-trauma)
+Chief Complaint: hematemesis
+Mental: Alert | Pain: Unknown
+Vitals: Temp 36.8C | HR 81 | RR 20 | SpO2 Unknown% | BP 162/97
+---
+[ID 28]
+Patient: 78y Female | Arrival: Private Car | Type: Illness (Non-trauma)
+Chief Complaint: hematemesis
+Mental: Alert | Pain: Unknown
+Vitals: Temp 36.4C | HR 100 | RR 20 | SpO2 98% | BP 80/40
+---
+[ID 33]
+Patient: 74y Female | Arrival: Private Car | Type: Illness (Non-trauma)
+Chief Complaint: epigastric pain
+Mental: Alert | Pain: 4/10
+Vitals: Temp 36.2C | HR 60 | RR 18 | SpO2 97% | BP 140/100
+---
+[ID 34]
+Patient: 32y Female | Arrival: Private Car | Type: Illness (Non-trauma)
+Chief Complaint: abd pain
+Mental: Alert | Pain: 3/10
+Vitals: Temp 36.5C | HR 100 | RR 24 | SpO2 100% | BP 110/36
+---
+[ID 36]
+Patient: 26y Female | Arrival: Private Car | Type: Illness (Non-trauma)
+Chief Complaint: abd pain
+Mental: Alert | Pain: 3/10
+Vitals: Temp 36.0C | HR 74 | RR 16 | SpO2 Unknown% | BP 121/76
+---
+[ID 37]
+Patient: 52y Male | Arrival: Public Ambulance | Type: Illness (Non-trauma)
+Chief Complaint: hematemesis
+Mental: Alert | Pain: Unknown
+Vitals: Temp 36.6C | HR 100 | RR 20 | SpO2 98% | BP 100/60
+---
+[ID 44]
+Patient: 64y Male | Arrival: Private Car | Type: Illness (Non-trauma)
+Chief Complaint: distension, abd
+Mental: Alert | Pain: Unknown
+Vitals: Temp 36.7C | HR 86 | RR 16 | SpO2 Unknown% | BP 120/79
+---
+[ID 49]
+Patient: 52y Female | Arrival: Walking | Type: Illness (Non-trauma)
+Chief Complaint: Rt. flank pain
+Mental: Alert | Pain: 6/10
+Vitals: Temp 36.5C | HR 75 | RR 20 | SpO2 98% | BP 110/60
+---
+[ID 54]
+Patient: 49y Male | Arrival: Private Ambulance | Type: Illness (Non-trauma)
+Chief Complaint: hematemesis
+Mental: Alert | Pain: Unknown
+Vitals: Temp 36.2C | HR 78 | RR 18 | SpO2 99% | BP 130/80
+---
+[ID 57]
+Patient: 71y Male | Arrival: Walking | Type: Illness (Non-trauma)
+Chief Complaint: ascites tapping
+Mental: Alert | Pain: 3/10
+Vitals: Temp 36.5C | HR 88 | RR 20 | SpO2 Unknown% | BP 139/94
+---
+[ID 58]
+Patient: 53y Male | Arrival: Private Car | Type: Illness (Non-trauma)
+Chief Complaint: hematemesis
+Mental: Alert | Pain: Unknown
+Vitals: Temp 36.1C | HR 110 | RR 20 | SpO2 98% | BP 100/60
+---
+[ID 59]
+Patient: 43y Female | Arrival: Private Car | Type: Illness (Non-trauma)
+Chief Complaint: Rt. flank pain
+Mental: Alert | Pain: 3/10
+Vitals: Temp 36.8C | HR 98 | RR 20 | SpO2 99% | BP 120/80
+---
+[ID 60]
+Patient: 63y Male | Arrival: Private Car | Type: Illness (Non-trauma)
+Chief Complaint: abdominal pain, Rt
+Mental: Alert | Pain: 3/10
+Vitals: Temp 36.3C | HR 78 | RR 20 | SpO2 98% | BP 110/70
+---
+[ID 65]
+Patient: 68y Female | Arrival: Private Car | Type: Illness (Non-trauma)
+Chief Complaint: vomiting
+Mental: Alert | Pain: 5/10
+Vitals: Temp 36.7C | HR 74 | RR 18 | SpO2 Unknown% | BP 167/80
+---
+[ID 66]
+Patient: 63y Male | Arrival: Private Car | Type: Illness (Non-trauma)
+Chief Complaint: for ascites tapping
+Mental: Responds to Verbal | Pain: Unknown
+Vitals: Temp 36.6C | HR 62 | RR 20 | SpO2 Unknown% | BP 137/69
+---
+[ID 67]
+Patient: 43y Male | Arrival: Private Car | Type: Illness (Non-trauma)
+Chief Complaint: acute epigastric pain
+Mental: Alert | Pain: 3/10
+Vitals: Temp 36.5C | HR 72 | RR 16 | SpO2 Unknown% | BP 148/104
+---
+[ID 69]
+Patient: 77y Female | Arrival: Private Ambulance | Type: Illness (Non-trauma)
+Chief Complaint: distension, abd
+Mental: Alert | Pain: Unknown
+Vitals: Temp 36.3C | HR 73 | RR 22 | SpO2 Unknown% | BP 135/81
+---
+[ID 70]
+Patient: 69y Female | Arrival: Private Car | Type: Illness (Non-trauma)
+Chief Complaint: epigastric pain
+Mental: Alert | Pain: 6/10
+Vitals: Temp 36.4C | HR 72 | RR 20 | SpO2 98% | BP 160/100
+---
+[ID 72]
+Patient: 65y Male | Arrival: Private Car | Type: Illness (Non-trauma)
+Chief Complaint: distension, abd
+Mental: Alert | Pain: Unknown
+Vitals: Temp 37.0C | HR 89 | RR 16 | SpO2 Unknown% | BP 131/72
+---
+[ID 75]
+Patient: 58y Female | Arrival: Public Ambulance | Type: Illness (Non-trauma)
+Chief Complaint: Flank pain, Rt.
+Mental: Alert | Pain: 7/10
+Vitals: Temp 36.1C | HR 61 | RR 24 | SpO2 Unknown% | BP 139/63
+---
+[ID 78]
+Patient: 58y Male | Arrival: Private Car | Type: Illness (Non-trauma)
+Chief Complaint: distension, abd
+Mental: Alert | Pain: 3/10
+Vitals: Temp 36.5C | HR 93 | RR 18 | SpO2 Unknown% | BP 91/67
+---
+[ID 89]
+Patient: 77y Male | Arrival: Private Car | Type: Illness (Non-trauma)
+Chief Complaint: Lt flank pain
+Mental: Alert | Pain: 3/10
+Vitals: Temp 36.3C | HR 67 | RR 20 | SpO2 93% | BP 120/80
+
+Classify every patient listed above. Respond ONLY with one line per patient in the exact format:
+ID XX: Y
+where XX is the 2-digit patient ID and Y is a single digit from 1 to 5. Do not include explanations or extra text.
+==================== HASTA AQUÍ ====================
+
+
+==================== COPIAR DESDE AQUÍ (Dominio Trauma_MSK (30 pacientes)) ====================
+You are performing retrospective ED triage using the 5-level KTAS scale:
+1 = Resuscitation (immediate life/limb threat, unresponsive)
+2 = Emergent (high risk, severe distress/vital instability, altered mental)
+3 = Urgent (moderate distress, stable vitals, prompt evaluation)
+4 = Less Urgent (mild symptoms, stable)
+5 = Non-Urgent (minor/chronic complaint, completely stable)
+
+Missing values mean unknown, not normal. Interpret pain in clinical context.
+
+Reference Examples (Different Clinical Area):
+Patient: 83y Female | Arrival: Public Ambulance | Type: Illness (Non-trauma)
+Chief Complaint: abd pain
+Mental: Responds to Pain | Pain: 3/10
+Vitals: Temp 37.0C | HR 93 | RR 20 | SpO2 Unknown% | BP 165/80
+KTAS: 2
+---
+Patient: 74y Male | Arrival: Private Car | Type: Illness (Non-trauma)
+Chief Complaint: abd pain
+Mental: Alert | Pain: 5/10
+Vitals: Temp 36.9C | HR 103 | RR 16 | SpO2 Unknown% | BP 143/76
+KTAS: 3
+---
+Patient: 33y Male | Arrival: Private Car | Type: Injury/Trauma
+Chief Complaint: Lt flank pain
+Mental: Alert | Pain: 3/10
+Vitals: Temp 36.5C | HR 85 | RR 20 | SpO2 Unknown% | BP 178/122
+KTAS: 4
+
+Patients to classify:
+[ID 03]
+Patient: 66y Male | Arrival: Public Ambulance | Type: Injury/Trauma
+Chief Complaint: Head Injury
+Mental: Responds to Verbal | Pain: 4/10
+Vitals: Temp 36.3C | HR 78 | RR 20 | SpO2 Unknown% | BP 149/94
+---
+[ID 07]
+Patient: 53y Male | Arrival: Public Ambulance | Type: Injury/Trauma
+Chief Complaint: head injury
+Mental: Alert | Pain: Unknown
+Vitals: Temp 36.7C | HR 64 | RR 20 | SpO2 Unknown% | BP 161/97
+---
+[ID 10]
+Patient: 56y Female | Arrival: Private Car | Type: Injury/Trauma
+Chief Complaint: right forearm burn
+Mental: Alert | Pain: 2/10
+Vitals: Temp 36.5C | HR 60 | RR 20 | SpO2 Unknown% | BP 137/75
+---
+[ID 13]
+Patient: 55y Male | Arrival: Public Ambulance | Type: Illness (Non-trauma)
+Chief Complaint: pain on Knee
+Mental: Responds to Verbal | Pain: 3/10
+Vitals: Temp 36.5C | HR 101 | RR 20 | SpO2 Unknown% | BP 111/69
+---
+[ID 19]
+Patient: 19y Male | Arrival: Private Ambulance | Type: Injury/Trauma
+Chief Complaint: Open Wound
+Mental: Alert | Pain: 7/10
+Vitals: Temp 36.0C | HR 110 | RR 22 | SpO2 98% | BP 80/50
+---
+[ID 20]
+Patient: 25y Male | Arrival: Private Car | Type: Injury/Trauma
+Chief Complaint: Pain, Hand
+Mental: Alert | Pain: 4/10
+Vitals: Temp 36.9C | HR 89 | RR 20 | SpO2 Unknown% | BP 137/110
+---
+[ID 21]
+Patient: 24y Female | Arrival: Private Car | Type: Illness (Non-trauma)
+Chief Complaint: leg pain left
+Mental: Alert | Pain: 8/10
+Vitals: Temp 37.2C | HR 119 | RR 20 | SpO2 Unknown% | BP 178/105
+---
+[ID 22]
+Patient: 48y Male | Arrival: Private Ambulance | Type: Injury/Trauma
+Chief Complaint: left leg pain
+Mental: Alert | Pain: 4/10
+Vitals: Temp 36.3C | HR 76 | RR 20 | SpO2 98% | BP 100/60
+---
+[ID 26]
+Patient: 55y Female | Arrival: Public Ambulance | Type: Injury/Trauma
+Chief Complaint: finger pain
+Mental: Alert | Pain: 8/10
+Vitals: Temp 37.3C | HR 71 | RR 18 | SpO2 Unknown% | BP 202/102
+---
+[ID 27]
+Patient: 30y Female | Arrival: Walking | Type: Injury/Trauma
+Chief Complaint: needle stick injury
+Mental: Alert | Pain: 1/10
+Vitals: Temp 36.5C | HR 76 | RR 20 | SpO2 Unknown% | BP 113/71
+---
+[ID 29]
+Patient: 50y Male | Arrival: Private Car | Type: Injury/Trauma
+Chief Complaint: Foot Injury
+Mental: Alert | Pain: 5/10
+Vitals: Temp 36.5C | HR 68 | RR 20 | SpO2 Unknown% | BP 137/81
+---
+[ID 31]
+Patient: 42y Female | Arrival: Private Car | Type: Illness (Non-trauma)
+Chief Complaint: bleeding, knee
+Mental: Alert | Pain: 3/10
+Vitals: Temp 36.8C | HR 70 | RR 20 | SpO2 Unknown% | BP 129/83
+---
+[ID 39]
+Patient: 57y Female | Arrival: Private Car | Type: Injury/Trauma
+Chief Complaint: facial injury
+Mental: Alert | Pain: 4/10
+Vitals: Temp 36.7C | HR 62 | RR 20 | SpO2 Unknown% | BP 158/97
+---
+[ID 42]
+Patient: 18y Female | Arrival: Private Car | Type: Illness (Non-trauma)
+Chief Complaint: hand tingling sense
+Mental: Alert | Pain: 2/10
+Vitals: Temp 36.8C | HR 79 | RR 18 | SpO2 Unknown% | BP 194/101
+---
+[ID 51]
+Patient: 48y Male | Arrival: Public Ambulance | Type: Injury/Trauma
+Chief Complaint: knee pain
+Mental: Responds to Verbal | Pain: Unknown
+Vitals: Temp 36.0C | HR 71 | RR 18 | SpO2 Unknown% | BP 121/87
+---
+[ID 53]
+Patient: 53y Male | Arrival: Public Ambulance | Type: Injury/Trauma
+Chief Complaint: Open Wound
+Mental: Alert | Pain: 4/10
+Vitals: Temp 36.4C | HR 100 | RR 20 | SpO2 97% | BP 130/80
+---
+[ID 55]
+Patient: 35y Male | Arrival: Private Car | Type: Injury/Trauma
+Chief Complaint: Open Wound
+Mental: Alert | Pain: 2/10
+Vitals: Temp 36.2C | HR 80 | RR 20 | SpO2 98% | BP 120/80
+---
+[ID 56]
+Patient: 44y Male | Arrival: Private Car | Type: Illness (Non-trauma)
+Chief Complaint: Pain, Ankle
+Mental: Alert | Pain: 3/10
+Vitals: Temp 36.0C | HR 80 | RR 20 | SpO2 98% | BP 120/80
+---
+[ID 61]
+Patient: 46y Male | Arrival: Private Car | Type: Injury/Trauma
+Chief Complaint: Chemical Burn
+Mental: Alert | Pain: Unknown
+Vitals: Temp 36.5C | HR 80 | RR 20 | SpO2 98% | BP 120/80
+---
+[ID 62]
+Patient: 41y Male | Arrival: Private Car | Type: Injury/Trauma
+Chief Complaint: scratch wound
+Mental: Alert | Pain: Unknown
+Vitals: Temp 36.5C | HR 102 | RR 18 | SpO2 Unknown% | BP 194/130
+---
+[ID 64]
+Patient: 27y Male | Arrival: Private Car | Type: Injury/Trauma
+Chief Complaint: facial injury
+Mental: Alert | Pain: 3/10
+Vitals: Temp 36.2C | HR 82 | RR 20 | SpO2 Unknown% | BP 117/65
+---
+[ID 68]
+Patient: 70y Male | Arrival: Walking | Type: Injury/Trauma
+Chief Complaint: Open Wound
+Mental: Alert | Pain: 2/10
+Vitals: Temp 36.6C | HR 80 | RR 18 | SpO2 98% | BP 110/70
+---
+[ID 71]
+Patient: 45y Male | Arrival: Private Car | Type: Illness (Non-trauma)
+Chief Complaint: pain, leg
+Mental: Alert | Pain: 3/10
+Vitals: Temp 36.6C | HR 86 | RR 18 | SpO2 Unknown% | BP 141/81
+---
+[ID 73]
+Patient: 56y Male | Arrival: Private Ambulance | Type: Illness (Non-trauma)
+Chief Complaint: upper back pain
+Mental: Alert | Pain: 8/10
+Vitals: Temp 36.0C | HR 84 | RR 22 | SpO2 100% | BP 180/100
+---
+[ID 74]
+Patient: 37y Male | Arrival: Private Car | Type: Injury/Trauma
+Chief Complaint: ocular injury, Lt.
+Mental: Alert | Pain: 6/10
+Vitals: Temp 36.1C | HR 78 | RR 18 | SpO2 99% | BP 120/80
+---
+[ID 82]
+Patient: 27y Male | Arrival: Public Ambulance | Type: Injury/Trauma
+Chief Complaint: Knee Injury
+Mental: Alert | Pain: 3/10
+Vitals: Temp 36.2C | HR 94 | RR 16 | SpO2 Unknown% | BP 136/79
+---
+[ID 83]
+Patient: 19y Female | Arrival: Private Car | Type: Injury/Trauma
+Chief Complaint: Ankle Injury
+Mental: Alert | Pain: 4/10
+Vitals: Temp 36.0C | HR 75 | RR 20 | SpO2 Unknown% | BP 154/70
+---
+[ID 84]
+Patient: 68y Female | Arrival: Public Ambulance | Type: Injury/Trauma
+Chief Complaint: arm pain, Lt
+Mental: Alert | Pain: 2/10
+Vitals: Temp 36.6C | HR 102 | RR 20 | SpO2 98% | BP 130/80
+---
+[ID 86]
+Patient: 50y Male | Arrival: Private Ambulance | Type: Illness (Non-trauma)
+Chief Complaint: upper back pain
+Mental: Alert | Pain: 6/10
+Vitals: Temp 36.5C | HR 64 | RR 20 | SpO2 97% | BP 120/60
+---
+[ID 87]
+Patient: 78y Female | Arrival: Walking | Type: Injury/Trauma
+Chief Complaint: Elbow Injury
+Mental: Alert | Pain: 5/10
+Vitals: Temp 37.2C | HR 102 | RR 16 | SpO2 Unknown% | BP 150/86
+
+Classify every patient listed above. Respond ONLY with one line per patient in the exact format:
+ID XX: Y
+where XX is the 2-digit patient ID and Y is a single digit from 1 to 5. Do not include explanations or extra text.
+==================== HASTA AQUÍ ====================

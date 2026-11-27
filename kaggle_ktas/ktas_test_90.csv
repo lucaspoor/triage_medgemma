@@ -1,0 +1,91 @@
+row_id,dominio,complejidad_nlp,sex_txt,Age,arrival_txt,injury_txt,mental_txt,Chief_complain,NRS_pain,SBP,DBP,HR,RR,BT,Saturation
+679,Abdominal_GI,Jerga_Compleja,Female,30,Private Car,Illness (Non-trauma),Alert,RLQ pain,6.0,113.0,67.0,87.0,20.0,36.0,
+188,Cardiopulmonar,Texto_Simple,Female,79,Public Ambulance,Illness (Non-trauma),Alert,abdomen discomfort,2.0,151.0,77.0,118.0,18.0,36.9,
+1252,Abdominal_GI,Texto_Simple,Male,49,Private Car,Illness (Non-trauma),Alert,abdomen distension,,100.0,60.0,102.0,20.0,36.4,97.0
+535,Trauma_MSK,Texto_Simple,Male,66,Public Ambulance,Injury/Trauma,Responds to Verbal,Head Injury,4.0,149.0,94.0,78.0,20.0,36.3,
+132,Cardiopulmonar,Texto_Simple,Male,82,Private Ambulance,Illness (Non-trauma),Alert,dyspnea,,150.0,100.0,116.0,26.0,37.0,68.0
+669,Cardiopulmonar,Jerga_Compleja,Male,79,Walking,Illness (Non-trauma),Alert,"pain, chest",6.0,113.0,56.0,110.0,20.0,36.3,
+626,Abdominal_GI,Texto_Simple,Female,57,Private Car,Illness (Non-trauma),Alert,epigastric pain,5.0,140.0,87.0,68.0,20.0,36.4,
+982,Trauma_MSK,Texto_Simple,Male,53,Public Ambulance,Injury/Trauma,Alert,head injury,,161.0,97.0,64.0,20.0,36.7,
+1090,Cardiopulmonar,Texto_Simple,Male,69,Private Car,Illness (Non-trauma),Alert,dyspnea,,100.0,70.0,88.0,20.0,36.7,99.0
+321,Abdominal_GI,Jerga_Compleja,Female,44,Public Ambulance,Illness (Non-trauma),Alert,LLQ pain,3.0,100.0,60.0,76.0,18.0,36.4,95.0
+1,Trauma_MSK,Jerga_Compleja,Female,56,Private Car,Injury/Trauma,Alert,right forearm burn,2.0,137.0,75.0,60.0,20.0,36.5,
+1055,Abdominal_GI,Texto_Simple,Female,65,Private Ambulance,Illness (Non-trauma),Alert,hematemesis,,130.0,80.0,90.0,22.0,36.9,97.0
+779,Abdominal_GI,Jerga_Compleja,Male,59,Private Car,Illness (Non-trauma),Alert,"distension, abd",,91.0,61.0,100.0,16.0,36.8,
+350,Trauma_MSK,Jerga_Compleja,Male,55,Public Ambulance,Illness (Non-trauma),Responds to Verbal,pain on Knee,3.0,111.0,69.0,101.0,20.0,36.5,
+72,Cardiopulmonar,Jerga_Compleja,Female,44,Private Car,Illness (Non-trauma),Alert,chest pain rt,4.0,116.0,72.0,70.0,20.0,36.0,
+434,Cardiopulmonar,Texto_Simple,Male,80,Private Car,Illness (Non-trauma),Alert,dyspnea,3.0,120.0,80.0,118.0,20.0,36.0,76.0
+37,Cardiopulmonar,Texto_Simple,Female,37,Private Car,Illness (Non-trauma),Alert,syncope,,164.0,79.0,66.0,20.0,36.5,
+352,Cardiopulmonar,Jerga_Compleja,Male,56,Private Car,Illness (Non-trauma),Alert,Left chest pain,3.0,150.0,90.0,68.0,20.0,36.4,99.0
+268,Abdominal_GI,Jerga_Compleja,Female,28,Private Car,Illness (Non-trauma),Alert,abd pain,3.0,120.0,72.0,90.0,20.0,37.3,
+115,Trauma_MSK,Texto_Simple,Male,19,Private Ambulance,Injury/Trauma,Alert,Open Wound,7.0,80.0,50.0,110.0,22.0,36.0,98.0
+473,Trauma_MSK,Jerga_Compleja,Male,25,Private Car,Injury/Trauma,Alert,"Pain, Hand",4.0,137.0,110.0,89.0,20.0,36.9,
+116,Trauma_MSK,Jerga_Compleja,Female,24,Private Car,Illness (Non-trauma),Alert,leg pain left,8.0,178.0,105.0,119.0,20.0,37.2,
+503,Trauma_MSK,Jerga_Compleja,Male,48,Private Ambulance,Injury/Trauma,Alert,left leg pain,4.0,100.0,60.0,76.0,20.0,36.3,98.0
+160,Abdominal_GI,Jerga_Compleja,Male,57,Private Ambulance,Illness (Non-trauma),Alert,Generalized abdominal pain,,90.0,60.0,128.0,22.0,36.0,99.0
+1058,Abdominal_GI,Texto_Simple,Male,66,Private Car,Illness (Non-trauma),Alert,hematemesis,,162.0,97.0,81.0,20.0,36.8,
+467,Cardiopulmonar,Jerga_Compleja,Male,24,Private Car,Illness (Non-trauma),Alert,"pain, chest",4.0,112.0,76.0,88.0,20.0,36.4,
+754,Trauma_MSK,Texto_Simple,Female,55,Public Ambulance,Injury/Trauma,Alert,finger pain,8.0,202.0,102.0,71.0,18.0,37.3,
+55,Trauma_MSK,Jerga_Compleja,Female,30,Walking,Injury/Trauma,Alert,needle stick injury,1.0,113.0,71.0,76.0,20.0,36.5,
+162,Abdominal_GI,Texto_Simple,Female,78,Private Car,Illness (Non-trauma),Alert,hematemesis,,80.0,40.0,100.0,20.0,36.4,98.0
+613,Trauma_MSK,Texto_Simple,Male,50,Private Car,Injury/Trauma,Alert,Foot Injury,5.0,137.0,81.0,68.0,20.0,36.5,
+379,Cardiopulmonar,Jerga_Compleja,Female,62,Private Car,Illness (Non-trauma),Alert,ant. chest pain,3.0,150.0,90.0,100.0,20.0,37.4,98.0
+316,Trauma_MSK,Jerga_Compleja,Female,42,Private Car,Illness (Non-trauma),Alert,"bleeding, knee",3.0,129.0,83.0,70.0,20.0,36.8,
+361,Cardiopulmonar,Jerga_Compleja,Female,57,Public Ambulance,Illness (Non-trauma),Alert,ant. chest pain,3.0,140.0,90.0,70.0,20.0,36.3,99.0
+85,Abdominal_GI,Texto_Simple,Female,74,Private Car,Illness (Non-trauma),Alert,epigastric pain,4.0,140.0,100.0,60.0,18.0,36.2,97.0
+1225,Abdominal_GI,Jerga_Compleja,Female,32,Private Car,Illness (Non-trauma),Alert,abd pain,3.0,110.0,36.0,100.0,24.0,36.5,100.0
+1221,Cardiopulmonar,Jerga_Compleja,Male,24,Private Car,Illness (Non-trauma),Alert,ant. chest pain,3.0,140.0,90.0,102.0,20.0,36.3,96.0
+258,Abdominal_GI,Jerga_Compleja,Female,26,Private Car,Illness (Non-trauma),Alert,abd pain,3.0,121.0,76.0,74.0,16.0,36.0,
+975,Abdominal_GI,Texto_Simple,Male,52,Public Ambulance,Illness (Non-trauma),Alert,hematemesis,,100.0,60.0,100.0,20.0,36.6,98.0
+717,Cardiopulmonar,Jerga_Compleja,Male,74,Private Ambulance,Illness (Non-trauma),Alert,ant. chest pain,6.0,110.0,60.0,60.0,20.0,36.6,96.0
+518,Trauma_MSK,Texto_Simple,Female,57,Private Car,Injury/Trauma,Alert,facial injury,4.0,158.0,97.0,62.0,20.0,36.7,
+1193,Cardiopulmonar,Texto_Simple,Male,84,Public Ambulance,Illness (Non-trauma),Alert,dyspnea,,180.0,80.0,72.0,20.0,36.0,99.0
+958,Cardiopulmonar,Jerga_Compleja,Female,49,Private Car,Illness (Non-trauma),Alert,ant. chest pain,,110.0,60.0,76.0,20.0,36.0,99.0
+192,Trauma_MSK,Jerga_Compleja,Female,18,Private Car,Illness (Non-trauma),Alert,hand tingling sense,2.0,194.0,101.0,79.0,18.0,36.8,
+888,Cardiopulmonar,Texto_Simple,Male,33,Private Car,Illness (Non-trauma),Alert,eye discomfort,,147.0,87.0,81.0,20.0,37.2,
+1041,Abdominal_GI,Jerga_Compleja,Male,64,Private Car,Illness (Non-trauma),Alert,"distension, abd",,120.0,79.0,86.0,16.0,36.7,
+252,Cardiopulmonar,Jerga_Compleja,Male,25,Private Car,Illness (Non-trauma),Alert,"pain, chest",3.0,160.0,94.0,114.0,20.0,37.1,
+866,Cardiopulmonar,Texto_Simple,Female,27,Private Car,Illness (Non-trauma),Alert,cough,,118.0,85.0,86.0,20.0,36.0,
+133,Cardiopulmonar,Texto_Simple,Female,90,Public Ambulance,Illness (Non-trauma),Alert,acute dyspnea,,65.0,45.0,100.0,30.0,36.0,
+964,Cardiopulmonar,Texto_Simple,Male,50,Private Car,Illness (Non-trauma),Alert,chest palpitation,,100.0,60.0,110.0,20.0,36.2,96.0
+104,Abdominal_GI,Jerga_Compleja,Female,52,Walking,Illness (Non-trauma),Alert,Rt. flank pain,6.0,110.0,60.0,75.0,20.0,36.5,98.0
+27,Cardiopulmonar,Jerga_Compleja,Male,74,Private Ambulance,Injury/Trauma,Alert,chest wall pain right,8.0,80.0,50.0,98.0,22.0,36.1,98.0
+948,Trauma_MSK,Texto_Simple,Male,48,Public Ambulance,Injury/Trauma,Responds to Verbal,knee pain,,121.0,87.0,71.0,18.0,36.0,
+554,Cardiopulmonar,Jerga_Compleja,Female,89,Public Ambulance,Illness (Non-trauma),Alert,Left chest pain,4.0,100.0,60.0,48.0,20.0,36.0,95.0
+17,Trauma_MSK,Texto_Simple,Male,53,Public Ambulance,Injury/Trauma,Alert,Open Wound,4.0,130.0,80.0,100.0,20.0,36.4,97.0
+953,Abdominal_GI,Texto_Simple,Male,49,Private Ambulance,Illness (Non-trauma),Alert,hematemesis,,130.0,80.0,78.0,18.0,36.2,99.0
+1217,Trauma_MSK,Texto_Simple,Male,35,Private Car,Injury/Trauma,Alert,Open Wound,2.0,120.0,80.0,80.0,20.0,36.2,98.0
+324,Trauma_MSK,Jerga_Compleja,Male,44,Private Car,Illness (Non-trauma),Alert,"Pain, Ankle",3.0,120.0,80.0,80.0,20.0,36.0,98.0
+3,Abdominal_GI,Texto_Simple,Male,71,Walking,Illness (Non-trauma),Alert,ascites tapping,3.0,139.0,94.0,88.0,20.0,36.5,
+977,Abdominal_GI,Texto_Simple,Male,53,Private Car,Illness (Non-trauma),Alert,hematemesis,,100.0,60.0,110.0,20.0,36.1,98.0
+319,Abdominal_GI,Jerga_Compleja,Female,43,Private Car,Illness (Non-trauma),Alert,Rt. flank pain,3.0,120.0,80.0,98.0,20.0,36.8,99.0
+381,Abdominal_GI,Jerga_Compleja,Male,63,Private Car,Illness (Non-trauma),Alert,"abdominal pain, Rt",3.0,110.0,70.0,78.0,20.0,36.3,98.0
+941,Trauma_MSK,Texto_Simple,Male,46,Private Car,Injury/Trauma,Alert,Chemical Burn,,120.0,80.0,80.0,20.0,36.5,98.0
+917,Trauma_MSK,Texto_Simple,Male,41,Private Car,Injury/Trauma,Alert,scratch wound,,194.0,130.0,102.0,18.0,36.5,
+1049,Cardiopulmonar,Texto_Simple,Male,65,Private Car,Illness (Non-trauma),Alert,dyspnea,,206.0,96.0,102.0,24.0,36.7,
+265,Trauma_MSK,Texto_Simple,Male,27,Private Car,Injury/Trauma,Alert,facial injury,3.0,117.0,65.0,82.0,20.0,36.2,
+558,Abdominal_GI,Texto_Simple,Female,68,Private Car,Illness (Non-trauma),Alert,vomiting,5.0,167.0,80.0,74.0,18.0,36.7,
+781,Abdominal_GI,Jerga_Compleja,Male,63,Private Car,Illness (Non-trauma),Responds to Verbal,for ascites tapping,,137.0,69.0,62.0,20.0,36.6,
+10,Abdominal_GI,Jerga_Compleja,Male,43,Private Car,Illness (Non-trauma),Alert,acute epigastric pain,3.0,148.0,104.0,72.0,16.0,36.5,
+1220,Trauma_MSK,Texto_Simple,Male,70,Walking,Injury/Trauma,Alert,Open Wound,2.0,110.0,70.0,80.0,18.0,36.6,98.0
+785,Abdominal_GI,Jerga_Compleja,Female,77,Private Ambulance,Illness (Non-trauma),Alert,"distension, abd",,135.0,81.0,73.0,22.0,36.3,
+711,Abdominal_GI,Texto_Simple,Female,69,Private Car,Illness (Non-trauma),Alert,epigastric pain,6.0,160.0,100.0,72.0,20.0,36.4,98.0
+11,Trauma_MSK,Jerga_Compleja,Male,45,Private Car,Illness (Non-trauma),Alert,"pain, leg",3.0,141.0,81.0,86.0,18.0,36.6,
+1047,Abdominal_GI,Jerga_Compleja,Male,65,Private Car,Illness (Non-trauma),Alert,"distension, abd",,131.0,72.0,89.0,16.0,37.0,
+755,Trauma_MSK,Jerga_Compleja,Male,56,Private Ambulance,Illness (Non-trauma),Alert,upper back pain,8.0,180.0,100.0,84.0,22.0,36.0,100.0
+684,Trauma_MSK,Jerga_Compleja,Male,37,Private Car,Injury/Trauma,Alert,"ocular injury, Lt.",6.0,120.0,80.0,78.0,18.0,36.1,99.0
+746,Abdominal_GI,Jerga_Compleja,Female,58,Public Ambulance,Illness (Non-trauma),Alert,"Flank pain, Rt.",7.0,139.0,63.0,61.0,24.0,36.1,
+337,Cardiopulmonar,Jerga_Compleja,Male,49,Private Ambulance,Illness (Non-trauma),Alert,ant. chest pain,3.0,110.0,80.0,84.0,20.0,36.6,98.0
+164,Cardiopulmonar,Texto_Simple,Female,80,Private Ambulance,Illness (Non-trauma),Responds to Pain,dyspnea,,100.0,60.0,100.0,,36.6,
+4,Abdominal_GI,Jerga_Compleja,Male,58,Private Car,Illness (Non-trauma),Alert,"distension, abd",3.0,91.0,67.0,93.0,18.0,36.5,
+271,Cardiopulmonar,Jerga_Compleja,Male,29,Private Car,Illness (Non-trauma),Alert,"pain, chest",3.0,134.0,81.0,82.0,20.0,36.5,
+61,Cardiopulmonar,Texto_Simple,Female,70,Public Ambulance,Illness (Non-trauma),Responds to Verbal,dyspnea,3.0,,,96.0,22.0,36.3,78.0
+196,Cardiopulmonar,Jerga_Compleja,Male,23,Private Car,Illness (Non-trauma),Alert,chest wall pain left,2.0,143.0,78.0,79.0,20.0,37.2,
+262,Trauma_MSK,Texto_Simple,Male,27,Public Ambulance,Injury/Trauma,Alert,Knee Injury,3.0,136.0,79.0,94.0,16.0,36.2,
+458,Trauma_MSK,Texto_Simple,Female,19,Private Car,Injury/Trauma,Alert,Ankle Injury,4.0,154.0,70.0,75.0,20.0,36.0,
+2,Trauma_MSK,Jerga_Compleja,Female,68,Public Ambulance,Injury/Trauma,Alert,"arm pain, Lt",2.0,130.0,80.0,102.0,20.0,36.6,98.0
+661,Cardiopulmonar,Jerga_Compleja,Female,77,Walking,Illness (Non-trauma),Alert,lower chest wall pain,5.0,202.0,91.0,88.0,16.0,36.6,
+692,Trauma_MSK,Jerga_Compleja,Male,50,Private Ambulance,Illness (Non-trauma),Alert,upper back pain,6.0,120.0,60.0,64.0,20.0,36.5,97.0
+102,Trauma_MSK,Texto_Simple,Female,78,Walking,Injury/Trauma,Alert,Elbow Injury,5.0,150.0,86.0,102.0,16.0,37.2,
+848,Cardiopulmonar,Texto_Simple,Female,24,Private Car,Illness (Non-trauma),Alert,Near syncope,,139.0,77.0,70.0,18.0,36.0,
+423,Abdominal_GI,Jerga_Compleja,Male,77,Private Car,Illness (Non-trauma),Alert,Lt flank pain,3.0,120.0,80.0,67.0,20.0,36.3,93.0

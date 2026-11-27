@@ -1,0 +1,113 @@
+{
+  "Cardiopulmonar": [
+    {
+      "subject_id": 10035631,
+      "stay_id": 39467106,
+      "temperature": 98.2,
+      "heartrate": 99.0,
+      "resprate": 23.0,
+      "o2sat": 78.0,
+      "sbp": 98.0,
+      "dbp": 60.0,
+      "pain": "0",
+      "acuity": 1,
+      "chiefcomplaint": "Dyspnea, Hypoxia",
+      "dominio": "Cardiopulmonar",
+      "complejidad_nlp": "Jerga_Compleja"
+    },
+    {
+      "subject_id": 10018328,
+      "stay_id": 34176810,
+      "temperature": 97.7,
+      "heartrate": 74.0,
+      "resprate": 20.0,
+      "o2sat": 96.0,
+      "sbp": 133.0,
+      "dbp": 65.0,
+      "pain": "3",
+      "acuity": 2,
+      "chiefcomplaint": "Syncope, Transfer",
+      "dominio": "Cardiopulmonar",
+      "complejidad_nlp": "Jerga_Compleja"
+    },
+    {
+      "subject_id": 10023239,
+      "stay_id": 35942924,
+      "temperature": 97.8,
+      "heartrate": 75.0,
+      "resprate": 16.0,
+      "o2sat": 99.0,
+      "sbp": 112.0,
+      "dbp": 61.0,
+      "pain": "7",
+      "acuity": 3,
+      "chiefcomplaint": "Presyncope, Weakness",
+      "dominio": "Cardiopulmonar",
+      "complejidad_nlp": "Jerga_Compleja"
+    }
+  ],
+  "Abdominal_GI": [
+    {
+      "subject_id": 10005866,
+      "stay_id": 30804580,
+      "temperature": 97.4,
+      "heartrate": 66.0,
+      "resprate": 18.0,
+      "o2sat": 99.0,
+      "sbp": 111.0,
+      "dbp": 68.0,
+      "pain": "8",
+      "acuity": 2,
+      "chiefcomplaint": "Abd pain, N/V",
+      "dominio": "Abdominal_GI",
+      "complejidad_nlp": "Jerga_Compleja"
+    },
+    {
+      "subject_id": 10021487,
+      "stay_id": 37714209,
+      "temperature": 96.7,
+      "heartrate": 114.0,
+      "resprate": 14.0,
+      "o2sat": 96.0,
+      "sbp": 119.0,
+      "dbp": 93.0,
+      "pain": "5",
+      "acuity": 3,
+      "chiefcomplaint": "ABDOMINAL MASS, FEVER",
+      "dominio": "Abdominal_GI",
+      "complejidad_nlp": "Jerga_Compleja"
+    }
+  ],
+  "Trauma_MSK": [
+    {
+      "subject_id": 10010867,
+      "stay_id": 30667562,
+      "temperature": 99.5,
+      "heartrate": 104.0,
+      "resprate": 16.0,
+      "o2sat": 100.0,
+      "sbp": 146.0,
+      "dbp": 94.0,
+      "pain": "0",
+      "acuity": 2,
+      "chiefcomplaint": "T-SPINE FX DISPLACEMENT",
+      "dominio": "Trauma_MSK",
+      "complejidad_nlp": "Jerga_Compleja"
+    },
+    {
+      "subject_id": 10039708,
+      "stay_id": 39747335,
+      "temperature": 98.5,
+      "heartrate": 84.0,
+      "resprate": 17.0,
+      "o2sat": 100.0,
+      "sbp": 116.0,
+      "dbp": 83.0,
+      "pain": "10",
+      "acuity": 3,
+      "chiefcomplaint": "L Knee pain",
+      "dominio": "Trauma_MSK",
+      "complejidad_nlp": "Jerga_Compleja"
+    }
+  ]
+}
